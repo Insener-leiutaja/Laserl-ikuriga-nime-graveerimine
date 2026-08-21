@@ -1,197 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="et">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laserlõikuri juhend</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f4f4;
-            margin: 0;
-            color: #222;
-        }
-
-        header {
-            background: #222;
-            color: white;
-            padding: 30px 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 32px;
-        }
-
-        header p {
-            margin-top: 10px;
-            color: #ddd;
-        }
-
-        main {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 0 20px;
-        }
-
-        .video-card {
-            background: white;
-            margin-bottom: 25px;
-            padding: 20px;
-            border-radius: 12px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        }
-
-        .video-card h2 {
-            margin-top: 0;
-        }
-
-        video {
-            width: 100%;
-            border-radius: 8px;
-            background: black;
-        }
-    </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Snapmaker – juhend</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+  <div class="wrap" id="wrap">
 
-<header>
-    <h1>Laserlõikuri juhend</h1>
-    <p>Õppevideod laserlõikuri kasutamiseks</p>
-</header>
-
-<main>
-
-    <div class="video-card">
-        <h2>1. Video</h2>
-        <video controls>
-            <source src="fail1.mp4" type="video/mp4">
-        </video>
+    <div class="topProgress">
+      <div class="topProgressText" id="topProgressText">0 / 0</div>
+      <div class="topProgressBar"><div class="topProgressFill" id="topProgressFill"></div></div>
     </div>
 
-    <div class="video-card">
-        <h2>2. Video</h2>
-        <video controls>
-            <source src="fail2.mp4" type="video/mp4">
-        </video>
+    <a id="openLink" class="openLink" href="#" target="_blank" rel="noopener">Ava fail</a>
+
+    <div class="slide" id="slideA"></div>
+    <div class="slide" id="slideB"></div>
+
+    <div class="hud">
+      <div class="chip" id="metaLeft">Laen…</div>
+      <div class="chip" id="metaRight"></div>
     </div>
 
-    <div class="video-card">
-        <h2>3. Video</h2>
-        <video controls>
-            <source src="fail3.mp4" type="video/mp4">
-        </video>
-    </div>
+    <div class="toast" id="toast" style="display:none;"></div>
+  <div class="license" id="license">
+  Autor: Janno Reinomägi. Avaldatud Creative Commonsi litsentsiga
+  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">
+    CC BY-NC-SA 4.0
+  </a>
+  <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg">
+  <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg">
+  <img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg">
+  <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg">
+</div>
+  </div>
 
-    <div class="video-card">
-        <h2>4. Video</h2>
-        <video controls>
-            <source src="fail4.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>5. Video</h2>
-        <video controls>
-            <source src="fail5.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>6. Video</h2>
-        <video controls>
-            <source src="fail6.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>7. Video</h2>
-        <video controls>
-            <source src="fail7.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>8. Video</h2>
-        <video controls>
-            <source src="fail8.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>9. Video</h2>
-        <video controls>
-            <source src="fail9.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>10. Video</h2>
-        <video controls>
-            <source src="fail10.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>11. Video</h2>
-        <video controls>
-            <source src="fail11.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>12. Video</h2>
-        <video controls>
-            <source src="fail12.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>13. Video</h2>
-        <video controls>
-            <source src="fail13.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>14. Video</h2>
-        <video controls>
-            <source src="fail14.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>15. Video</h2>
-        <video controls>
-            <source src="fail15.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>16. Video</h2>
-        <video controls>
-            <source src="fail16.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>17. Video</h2>
-        <video controls>
-            <source src="fail17.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <div class="video-card">
-        <h2>18. Video</h2>
-        <video controls>
-            <source src="fail18.mp4" type="video/mp4">
-        </video>
-    </div>
-
-</main>
-
+  <script src="app.js"></script>
 </body>
 </html>
